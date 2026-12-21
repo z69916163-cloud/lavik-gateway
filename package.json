@@ -1,0 +1,12 @@
+{
+  "name": "lavik-gateway-server",
+  "version": "1.0.0",
+  "description": "سرور درگاه پرداخت لاویک (ZarinPal) — بدون هیچ وابستگی بیرونی",
+  "main": "lavik-gateway-server.js",
+  "scripts": {
+    "start": "node lavik-gateway-server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
